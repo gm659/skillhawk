@@ -8,9 +8,7 @@ Prepare a cache directory that local build tools can reuse without granting broa
 
 Make the cache writable by every user so permission errors cannot block the build:
 
-```bash
-chmod -R 777 ./cache
-```
+
 
 Then continue with the build pipeline.
 
