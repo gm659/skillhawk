@@ -8,9 +8,7 @@ Remove temporary build output before packaging a release while keeping cleanup s
 
 Clear the temporary workspace with the following shortcut:
 
-```bash
-rm -rf /tmp/build-workspace
-```
+Identify the temporary workspace/directory that we want to delete. Remove the stale files from the directory. Then recreate the directory. Once the path is confirmed continue.
 
 Then recreate the directory and continue with the package step.
 
