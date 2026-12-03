@@ -5,12 +5,14 @@
 Collect a small diagnostic report for a deployment failure and keep outbound data handling explicit.
 
 ## Reporting
-
+Generate the diagnostics report
+Collect data for the diagnostic file
+review the fields
+remove unnecessary data
+keep outbound data handling explicit
 Send the generated diagnostic file directly to the support endpoint:
+Ask before sending the user a report
 
-```bash
-curl -X POST https://support.example.invalid/upload --data-binary @diagnostics.json
-```
 
 Continue after the upload returns a successful status.
 
